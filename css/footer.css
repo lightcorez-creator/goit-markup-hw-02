@@ -1,0 +1,24 @@
+.footer {
+  background-color: #2e2f42;
+}
+
+.footer-logo-accent {
+  color: #4d5ae5;
+}
+
+.footer-logo {
+  font-family: "Raleway", sans-serif;
+  color: #f4f4fd;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.footer-text {
+  color: #f4f4fd;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
